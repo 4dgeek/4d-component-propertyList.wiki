@@ -15,8 +15,7 @@ In the demo database run the test form.
 5. Create a callback method as you like and share it
 6. Setup in the on load event of the webarea the various properties as you like
 
-
-If (True)  //Declaration
+`If (True)  //Declaration
 C_OBJECT($option_o)
 End if 
 
@@ -44,3 +43,4 @@ propertyList_AppendSelect (->$propertyList_settings_ao;"Group two";"select1";"Se
 
 propertyList_SetContent ("propertyList";JSON Stringify array($propertyList_settings_ao);"myCallback")
 End if 
+`
